@@ -297,7 +297,7 @@ export NODE_EXTRA_CA_CERTS="$HOME/Library/Application Support/Caddy/pki/authorit
 
 Update the relevant variables in each app's `.env` file:
 
-- `apps/auth/.env`: Update `OP_ISSUER`, `OP_PORT`, `REDIRECT_URI`
+- `apps/auth/.env`: Update `OP_ISSUER`, `OP_PORT`, `REDIRECT_URI`, `POST_LOGOUT_REDIRECT_URI`
 - `apps/api/.env`: Update `API_HOST`, `API_PORT`, `OP_ISSUER`
 - `apps/app/.env`: Update `APP_HOST`, `APP_PORT`, `OP_ISSUER`, `REDIRECT_URI`, `API_BASE_URL`
 
@@ -318,7 +318,7 @@ If you haven't already, create `.env` files for each app (see [Configure Environ
 ```bash
 # Service URLs
 OP_ISSUER=https://id.localtest.me
-APP_BASE_URL=https://app.localtest.me
+APP_HOST=https://app.localtest.me
 API_BASE_URL=https://api.localtest.me
 
 # Ports
